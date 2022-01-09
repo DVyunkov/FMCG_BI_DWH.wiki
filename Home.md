@@ -7,7 +7,7 @@
 
 ## Состав Корпоративного хранилища
 
--	Озеро данных (Data Lake) - проект DP_DataLake
+-	<Озеро данных (Data Lake)> - проект DP_DataLake
 -	Ядро хранилища DWH (Core Data Layer) - проект DP_CDWH
 -	Аналитические витрины (Data Mart Layer) - проект DP_Staging
 -	Сервисный слой DWH (Service Layer) - проект DP_Staging
